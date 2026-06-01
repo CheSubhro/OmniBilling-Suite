@@ -77,3 +77,4 @@ Build the application for production
 Bash
 npm run build
 
+# Developed with 💜 by CheSubhro.
