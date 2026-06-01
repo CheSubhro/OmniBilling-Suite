@@ -19,11 +19,14 @@ OmniBilling Suite is a professional, high-performance Admin Dashboard and Invoic
 
 
 
-![Uploading screencapture-localhost-5173-admin-products-2026-06-01-18_26_59.jpg…]()
-<img width="1366" height="700" alt="screencapture-localhost-5173-admin-categories-2026-06-01-18_26_45" src="https://github.com/user-attachments/assets/74ae9423-6bef-45a7-9bd7-40621712eb9d" />
+<img width="1366" height="700" alt="screencapture-localhost-5173-admin-categories-2026-06-01-18_26_45" src="https://github.com/user-attachments/assets/e504cae8-f0b2-4f67-84bf-22bd3f47a3d7" />
+<img width="1366" height="795" alt="screencapture-localhost-5173-admin-products-2026-06-01-18_26_59" src="https://github.com/user-attachments/assets/24bd1c23-a115-40b3-9641-5e44c176ff83" />
+<img width="1366" height="877" alt="screencapture-localhost-5173-invoice-generator-2026-06-01-18_27_21" src="https://github.com/user-attachments/assets/ce3ebb5c-ebc3-4a0a-b610-d16072fc43ed" />
+<img width="1366" height="641" alt="screencapture-localhost-5173-login-2026-06-01-18_23_25" src="https://github.com/user-attachments/assets/92afb665-53a9-4920-a609-f0f9b2b03347" />
+<img width="1366" height="641" alt="screencapture-localhost-5173-login-2026-06-01-18_26_19" src="https://github.com/user-attachments/assets/f3903d3f-92d8-4965-a670-d35c384e4fe8" />
+<img width="1366" height="641" alt="screencapture-localhost-5173-admin-2026-06-01-18_26_34" src="https://github.com/user-attachments/assets/a40b681a-5ea0-42e8-975e-2a49de0f5060" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/9a6707ac-ed45-41d9-901b-1ba713e52f6b" />
 
-<img width="1366" height="641" alt="screencapture-localhost-5173-login-2026-06-01-18_26_19" src="https://github.com/user-attachments/assets/334c17c5-11f4-4632-9fde-b01a3e6c28db" />
-<img width="1366" height="641" alt="screencapture-localhost-5173-login-2026-06-01-18_23_25" src="https://github.com/user-attachments/assets/3f55bb52-75ee-4d0f-8cbd-c1af68f1e9d9" />
 
 
 
